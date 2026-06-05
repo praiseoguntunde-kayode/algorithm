@@ -1,0 +1,35 @@
+Algorithm Sentence_Analysis
+
+Declare character ch
+Declare integer length, words, vowels
+
+Set length = 0
+Set words = 1
+Set vowels = 0
+
+Read ch
+
+While ch ≠ '.'
+
+    length = length + 1
+
+    If ch = ' ' Then
+        words = words + 1
+    EndIf
+
+    If ch = 'a' OR ch = 'e' OR ch = 'i' OR ch = 'o' OR ch = 'u'
+       OR ch = 'A' OR ch = 'E' OR ch = 'I' OR ch = 'O' OR ch = 'U' Then
+          vowels = vowels + 1
+    EndIf
+
+    Read ch
+
+EndWhile
+
+length = length + 1
+
+Display "Length = ", length
+Display "Words = ", words
+Display "Vowels = ", vowels
+
+End Algorithm
